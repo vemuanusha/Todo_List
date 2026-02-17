@@ -1,0 +1,57 @@
+body{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(196, 216, 248);
+    padding: 20px;
+}
+.todo{
+    background-color:rgb(131, 178, 239);
+    padding: 40px;
+    border-radius:5px;
+    border-color: black;
+    box-shadow:0px 3px 4px;
+}
+#input{
+    border-radius: 4px;
+    border: 1px solid black;
+    border-color: black;
+    border-style: groove;
+}
+#sbt{
+    background-color: rgb(121, 115, 237);
+    border: none;
+    border-radius: 4px;
+    color: white;
+}
+#sbt:hover{
+    cursor: pointer;
+    background-color: rgb(200, 217, 232);
+    color: rgb(94, 115, 210);
+}
+.delbtn{
+    background:none;
+    border: none;
+    color: red;
+    font-size: 25px;
+    cursor: pointer;
+    
+}
+.delbtn:hover{
+    color: darkred;
+}
+#ul{
+    list-style-type: none;
+    padding: 0; 
+}
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 20px;
+    background-color:rgb(180, 198, 240);
+    border-radius: 5px;
+}
+
+
